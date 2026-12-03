@@ -1,168 +1,111 @@
-
 #EXTM3U
-
-#EXTINF:-1 tvg-logo="https://www.jamuna.tv/uploads/settings/jtv-logo-whitelogo-1-1754573204.png" group-title="Bangladeshi Channels",Jamuna TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jamuna-tv.png" group-title="Bangladeshi Channels",Jamuna TV
 https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oSqJIYm.jpeg" group-title="Bangladeshi Channels",Independent TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/independent-tv.png" group-title="Bangladeshi Channels",Independent TV
 https://drk6xq0vhn.gpcdn.net/live/independent_tv_abr/live/independent_tv_720/chunks.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=starnews.com.bd&sz=256" group-title="Bangladeshi Channels",Star News
+#EXTINF:-1 group-title="Bangladeshi Channels",Star News
 http://103.135.253.32:8080/Star-News/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="Bangladeshi Channels",Ekattor HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekattor-tv.png" group-title="Bangladeshi Channels",Ekattor HD
 https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6NDFOjS.png" group-title="Bangladeshi Channels",Channel 24 HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-24.png" group-title="Bangladeshi Channels",Channel 24 HD
 https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=mytvbd.tv&sz=256" group-title="Bangladeshi Channels",MY TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/my-tv.png" group-title="Bangladeshi Channels",MY TV
 https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/i54AQic.png" group-title="Bangladeshi Channels",News 24 HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/news-24.png" group-title="Bangladeshi Channels",News 24 HD
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/znJiCbm.jpeg" group-title="Bangladeshi Channels",ATN News
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-news-e0442addb4.png" group-title="Bangladeshi Channels",ATN News
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=ekushey.tv&sz=256" group-title="Bangladeshi Channels",E TV
+#EXTINF:-1 group-title="Bangladeshi Channels",E TV
 https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/bn/thumb/f/f6/%E0%A6%B8%E0%A6%AE%E0%A6%AF%E0%A6%BC_%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/960px-%E0%A6%B8%E0%A6%AE%E0%A6%AF%E0%A6%BC_%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png" group-title="Bangladeshi Channels",Somoy TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/somoy-tv.png" group-title="Bangladeshi Channels",Somoy TV
 https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ItrZok1.png" group-title="Bangladeshi Channels",DBC News HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/dbc-news.png" group-title="Bangladeshi Channels",DBC News HD
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=deeptoplay.com&sz=256" group-title="Bangladeshi Channels",Deepto TV HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/deepto-tv.png" group-title="Bangladeshi Channels",Deepto TV HD
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=madanichannel.com&sz=256" group-title="Bangladeshi Channels",MADANI TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_b8b896039b6eb685a11aab0b7b4a33d3_playmist_madani_tv_400x400.jpg" group-title="Bangladeshi Channels",MADANI TV
 https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=nexustvbd.com&sz=256" group-title="Bangladeshi Channels",NEXUS TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nexus-tv.png" group-title="Bangladeshi Channels",NEXUS TV
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=ekhon.tv&sz=256" group-title="Bangladeshi Channels",Ekhon TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ekhon-tv.png" group-title="Bangladeshi Channels",Ekhon TV
 https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=channelionline.com&sz=256" group-title="Bangladeshi Channels",Channel I HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-i.png" group-title="Bangladeshi Channels",Channel I HD
 https://tvsen3.b-cdn.net/qUud8Nxs/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/ef/NTV_%28Bangladesh%29_logo.svg/1280px-NTV_%28Bangladesh%29_logo.svg.png" group-title="Bangladeshi Channels",NTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ntv.png" group-title="Bangladeshi Channels",NTV
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=banglavision.tv&sz=256" group-title="Bangladeshi Channels",Bangla Vision
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/banglavision.png" group-title="Bangladeshi Channels",Bangla Vision
 https://tvsen5.aynaott.com/banglavision/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ATN_Bangla.png/500px-ATN_Bangla.png" group-title="Bangladeshi Channels",ATN Bangla
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/atn-bangla.png" group-title="Bangladeshi Channels",ATN Bangla
 https://tvsen5.aynaott.com/atnbangla/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=channel1.tv&sz=256" group-title="Bangladeshi Channels",Channel 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/channel-1.png" group-title="Bangladeshi Channels",Channel 1
 https://stream.ottplus.live/live/channel_1_hd_abr/live/channel_1_hd_720/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=anandatv.tv&sz=256" group-title="Bangladeshi Channels",ANANDA TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ananda-tv.png" group-title="Bangladeshi Channels",ANANDA TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/BIJOY_TV_Logo_BD.png/500px-BIJOY_TV_Logo_BD.png" group-title="Bangladeshi Channels",Bijoy TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bijoy-tv.png" group-title="Bangladeshi Channels",Bijoy TV
 https://stream.ottplus.live/live/bijoy_tv_abr/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zoLwwUK.png" group-title="Bangladeshi Channels",Desh TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/desh-tv.png" group-title="Bangladeshi Channels",Desh TV
 https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bangla_TV_logo.svg/500px-Bangla_TV_logo.svg.png" group-title="Bangladeshi Channels",BANGLA TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/bangla-tv-9e5f3366c8.png" group-title="Bangladeshi Channels",BANGLA TV
 http://116.204.149.16/banglatv/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=rtvonline.com&sz=256" group-title="Bangladeshi Channels",RTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/verified-rtv-bangladesh-720p-6421f55b0f.png" group-title="Bangladeshi Channels",RTV
 http://tvsen5.aynascope.net/RtvHD/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=nagorik.com&sz=256" group-title="Bangladeshi Channels",Nagorik TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/nagorik-tv-90b5d16aaf.png" group-title="Bangladeshi Channels",Nagorik TV
 https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://maasranga.tv/wp-content/uploads/2023/11/cropped-Logo-for-website-1.jpg" group-title="Bangladeshi Channels",Maasranga TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/maasranga-tv.png" group-title="Bangladeshi Channels",Maasranga TV
 http://tvsen5.aynascope.net/maasrangatv/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=boishakhionline.com&sz=256" group-title="Bangladeshi Channels",Boishakhi TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/boishakhi-tv.png" group-title="Bangladeshi Channels",Boishakhi TV
 https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=mohonatv.com&sz=256" group-title="Bangladeshi Channels",Mohona TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/mohona-tv-a1da8879e5.png" group-title="Bangladeshi Channels",Mohona TV
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=moviebanglatv.com&sz=256" group-title="Bangladeshi Channels",MOVIE BANGLA TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/movie-bangla.png" group-title="Bangladeshi Channels",MOVIE BANGLA TV
 https://stream.ottplus.live/live/movie_bangla_abr/live/movie_bangla_720/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=asiantv.com.bd&sz=256" group-title="Bangladeshi Channels",Asian TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png" group-title="Bangladeshi Channels",Asian TV
 https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=disneystar.com&sz=256" group-title="Indian Bengali",Star Jalsha
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-jalsha.png" group-title="Indian Bengali",Star Jalsha
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=zeebangla.com&sz=256" group-title="Indian Bengali",Zee Bangla
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-bangla.png" group-title="Indian Bengali",Zee Bangla
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=colorsbangla.com&sz=256" group-title="Indian Bengali",Colors Bangla
+#EXTINF:-1 group-title="Indian Bengali",Colors Bangla
 http://103.114.11.37:8081/Colors-bangla/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=sonyaath.com&sz=256" group-title="Indian Bengali",Sony Aath
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-aath.png" group-title="Indian Bengali",Sony Aath
 https://stream.ottplus.live/live/sony_aath_abr/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=disneystar.com&sz=256" group-title="Indian Bengali",Star Jalsha Movies
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/jalsha-movies.png" group-title="Indian Bengali",Star Jalsha Movies
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=colorsbangla.com&sz=256" group-title="Indian Bengali",Colors Bangla Cinema
+#EXTINF:-1 group-title="Indian Bengali",Colors Bangla Cinema
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=khushboobangla.com&sz=256" group-title="Indian Bengali",Khusbo Bangla
+#EXTINF:-1 group-title="Indian Bengali",Khusbo Bangla
 http://103.175.73.12:8080/live/375/375_0.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=enterr10.com&sz=256" group-title="Indian Bengali",Enterr10 Bangla
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/enter10-bangla.png" group-title="Indian Bengali",Enterr10 Bangla
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=amarbanglatv.in&sz=256" group-title="Indian Bengali",Sananda TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sananda-tv-af0df4f34c.png" group-title="Indian Bengali",Sananda Tv
 http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=sunbangla.in&sz=256" group-title="Indian Bengali",Sun Bangla
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sun-bangla.png" group-title="Indian Bengali",Sun Bangla
 http://27.124.71.27/Sun_Bangla/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=akashart.com&sz=256" group-title="Indian Bengali",Akash Art
+#EXTINF:-1 group-title="Indian Bengali",Akash Art
 https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/tracks-v1a1/mono.m3u8#skym3u.dev
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=zeebangla.com&sz=256" group-title="Indian Bengali",Zee Bangla Cinema
+#EXTINF:-1 group-title="Indian Bengali",Zee Bangla Cinema
 https://media.hmair.xyz/api/play/Zee%20Bangla%20Cinema.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=asports.tv&sz=256" group-title="Sports",A Sports
+#EXTINF:-1 group-title="Sports",A Sports
 https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=tsports.com&sz=256" group-title="Sports",T Sports
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/t-sports.png" group-title="Sports",T Sports
 https://livetv.shamon-cable.net:8443/T-Sports-FHD/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=eurosport.com&sz=256" group-title="Sports",EURO SPORTS
+#EXTINF:-1 group-title="Sports",EURO SPORTS
 https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/live/euro_sports_hd_480/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=ptv.com.pk&sz=256" group-title="Sports",PTV SPORTS
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/ptv-sports.png" group-title="Sports",PTV-SPORTS
 http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=rongeentv.com&sz=256" group-title="Kids",rongeentv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/rongeen-tv.png" group-title="Kids",rongeentv
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=zillarbarta.com&sz=256" group-title="Kids",ZBcatun
+#EXTINF:-1 group-title="Kids",ZBcatun
 https://server.zillarbarta.com/zbcatun/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=duronto.tv&sz=256" group-title="Kids",DORONTU TV
+#EXTINF:-1 group-title="Kids",DORONTU TV
 http://103.135.253.32:8080/DORONTU-TV/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=nick.com&sz=256" group-title="Kids",NICK TV
+#EXTINF:-1 group-title="Kids",NICK TV
 http://103.135.253.32:8080/NICK/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=zoomtv.in&sz=256" group-title="Hindi Channels",Zoom
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zoom-tv.png" group-title="Hindi Channels",Zoom
 https://d2esfk1pb9cdob.cloudfront.net/chunklist_0.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=sonypicturesnetworks.com&sz=256" group-title="Hindi Channels",Sony Max
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-max.png" group-title="Hindi Channels",Sony max
 https://media.hmair.xyz/api/play/Sony%20MAX.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.google.com/s2/favicons?domain=animalplanet.com&sz=256" group-title="Hindi Channels",Animal Planet HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_a49ebd8c1eabd8e7cc20297a0fda92f5_playmist_animal_planet_hd_400x400.jpg" group-title="Hindi Channels",Animal Planet HD
 https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd_abr/live/animal_planet_hd/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_e6222cfb0e0f7e22736f3496cc98a897_playmist_discovery_hd_400x400.jpg" group-title="Hindi Channels",Discovery HD
+https://raw.githubusercontent.com/bushmr263-ship-it/online-tv/main/playlist.m3u
